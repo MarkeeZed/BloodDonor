@@ -1,6 +1,8 @@
 {{>header}}
 
 <div id="result-container">
+
+    <!--Messages for results screen-->
     <h2>Results</h2>
 
     <p>Thanks for your interest in donating blood, {{donor.firstName}}.</p>
@@ -14,8 +16,7 @@
 
     <p>{{resultMessage}}</p>
 
-<!--    Display ineligible reasons, if there are any -->
-
+    <!--Display ineligible reasons, if there are any -->
     <ul>
     {{#ineligibleReasons}}
         <li>{{.}}</li>

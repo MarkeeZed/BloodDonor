@@ -12,7 +12,6 @@ public class ErrorUtils {
         for (FieldError error : errorList) {
             System.out.println("fieldError " + error);
             String fieldName = error.getField();
-
             String errorMessage = error.getDefaultMessage();
             if (error.getCodes() != null && List.of(error.getCodes()).contains("typeMismatch.int")) {
                 errorMessage = "Enter only integer values"; // Replace with more user-friendly message

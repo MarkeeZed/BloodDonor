@@ -25,6 +25,7 @@ public class BloodDonorController {
     @PostMapping("/submitDonorForm")
     public String processDonorForm(@Valid Donor donor, BindingResult bindingResult, Model model) {
         if (bindingResult.hasErrors()) {
+            // Invalid user data is entered
             List<FieldError> fieldErrors = bindingResult.getFieldErrors();
             Map<String, String> validationErrorMap = ErrorUtils.createErrorMap(fieldErrors);
             model.addAttribute("validationErrorMap", validationErrorMap);
